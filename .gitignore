@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Nunca versionar instalação do jogo, binários ou saves reais
+Game/
+Larp/
+LarpNeo/
+Launcher/
+vodka-win64/
+larp-more-better-*/
+**/data/
+*.exe
+*.dll
+*.pdb
+*.xex
+*.iso
+*.bin
+saves/
+save-backups/
+storage/

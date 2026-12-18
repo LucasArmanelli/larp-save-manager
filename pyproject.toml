@@ -1,0 +1,18 @@
+[project]
+name = "larp-save-manager"
+version = "0.1.0"
+description = "Gerenciador de saves do LARP, independente do launcher"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Lucas Armanelli" }]
+
+[project.scripts]
+larp-save-manager = "larp_save_manager.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["larp_save_manager*"]
